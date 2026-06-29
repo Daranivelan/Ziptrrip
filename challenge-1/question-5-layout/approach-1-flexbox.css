@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+#container {
+  display: flex;
+  width: 100%;
+  max-width: 800px;
+  border: 2px solid #333;
+  margin: 1rem 0;
+}
+
+.box {
+  padding: 1rem;
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+  min-width: 0; /* prevents flex child overflow */
+}
+
+.fixed {
+  flex: 0 0 100px;
+  width: 100px;
+}
+
+.left {
+  text-align: left;
+}
+
+.right {
+  margin-left: auto;
+}
+
+.middle {
+  flex: 1 1 auto;
+}
