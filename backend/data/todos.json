@@ -1,0 +1,32 @@
+[
+  {
+    "id": "f7e7250d-e251-43a4-b8a8-52d0d951761c",
+    "title": "Test todo",
+    "description": "Assignment check",
+    "priority": "high",
+    "completed": false,
+    "createdAt": "2026-06-29T07:00:50.879Z",
+    "updatedAt": "2026-06-29T08:03:13.826Z",
+    "dueDate": "2026-06-28T00:00:00.000Z"
+  },
+  {
+    "id": "47daae81-9312-4a50-a95a-df34ef0a1603",
+    "title": "Ziptrrip Assignment",
+    "description": "Complete the Ziptrrip Assignment",
+    "priority": "high",
+    "completed": false,
+    "createdAt": "2026-06-29T07:10:37.069Z",
+    "updatedAt": "2026-06-29T08:05:49.360Z",
+    "dueDate": "2026-06-30T00:00:00.000Z"
+  },
+  {
+    "id": "d0c886f3-946d-4af9-8294-db0301402bd9",
+    "title": "Due date test",
+    "description": "search check",
+    "priority": "low",
+    "completed": false,
+    "dueDate": "2026-07-15T00:00:00.000Z",
+    "createdAt": "2026-06-29T08:01:43.112Z",
+    "updatedAt": "2026-06-29T08:06:00.658Z"
+  }
+]
